@@ -1,0 +1,17 @@
+{
+  "trace_id": "c45a9511-54b7-4798-9efb-3a5551d6e06f",
+  "project_dir": "/Users/hev/workspace/hev/belay",
+  "started_at": "2026-02-21T12:17:17.377304+00:00",
+  "git_branch": "HEAD",
+  "prompts": [
+    {
+      "sequence": 1,
+      "timestamp": "2026-02-21T12:17:17.377446+00:00",
+      "prompt_text": "I want to update the data to match the pattern and phases used by ../hiveminer and ditch some of the freeplay language. \n\n- At the parent level let's call it a trace. Let's call out the total time it took. Typical is like 15 minutes.\n- Name first phase discovery - opus. Typical like 3 to 4 minutes. This will be one claud code session with\n- Dozones of bash tool calls. Each tool will add to the context window. \n- See the hiveminer for the subsequent named phases. \n\nask me questions",
+      "git_sha": null,
+      "git_sha_full": null,
+      "files_changed": [],
+      "files_staged": []
+    }
+  ]
+}

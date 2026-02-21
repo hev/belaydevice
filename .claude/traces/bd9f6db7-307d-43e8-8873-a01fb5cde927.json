@@ -1,0 +1,26 @@
+{
+  "trace_id": "bd9f6db7-307d-43e8-8873-a01fb5cde927",
+  "project_dir": "/Users/hev/workspace/hev/belay",
+  "started_at": "2026-02-21T12:40:32.514135+00:00",
+  "git_branch": "HEAD",
+  "prompts": [
+    {
+      "sequence": 1,
+      "timestamp": "2026-02-21T12:40:32.514478+00:00",
+      "prompt_text": "Looks good but put the events at the parent level and call the phases. I also don't see tool calls. These should be there",
+      "git_sha": null,
+      "git_sha_full": null,
+      "files_changed": [],
+      "files_staged": []
+    },
+    {
+      "sequence": 2,
+      "timestamp": "2026-02-21T12:45:33.206391+00:00",
+      "prompt_text": "I think the only details we have on the tool call is bash for the most part",
+      "git_sha": null,
+      "git_sha_full": null,
+      "files_changed": [],
+      "files_staged": []
+    }
+  ]
+}

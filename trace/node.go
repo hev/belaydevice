@@ -86,9 +86,15 @@ func (n *Node) TotalCost() float64 {
 	return total
 }
 
-// TotalInputTokens returns the sum of InputTokens across all descendants.
+// TotalInputTokens returns the total input tokens for this node.
+// For nodes with children, it sums children that have their own InputTokens set
+// (phases store final totals). For leaf nodes, returns the node's own value.
 func (n *Node) TotalInputTokens() int {
 	if len(n.Children) == 0 {
+		return n.InputTokens
+	}
+	// If this node has its own token count, use it (phases store final totals).
+	if n.InputTokens > 0 {
 		return n.InputTokens
 	}
 	var total int
@@ -98,9 +104,15 @@ func (n *Node) TotalInputTokens() int {
 	return total
 }
 
-// TotalOutputTokens returns the sum of OutputTokens across all descendants.
+// TotalOutputTokens returns the total output tokens for this node.
+// For nodes with children, it sums children that have their own OutputTokens set
+// (phases store final totals). For leaf nodes, returns the node's own value.
 func (n *Node) TotalOutputTokens() int {
 	if len(n.Children) == 0 {
+		return n.OutputTokens
+	}
+	// If this node has its own token count, use it (phases store final totals).
+	if n.OutputTokens > 0 {
 		return n.OutputTokens
 	}
 	var total int

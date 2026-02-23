@@ -4,7 +4,7 @@ import (
 	"fmt"
 	"os"
 
-	"belay/trace"
+	"belaydevice/trace"
 )
 
 func main() {

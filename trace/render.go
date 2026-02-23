@@ -79,7 +79,11 @@ func formatNodeLine(n *Node) string {
 	// Trace label or agent name
 	isTrace := n.NodeType == "trace"
 	if isTrace {
-		parts = append(parts, fmt.Sprintf("%strace%s", colorDim, colorReset))
+		label := "trace"
+		if n.AgentName != "" {
+			label = n.AgentName
+		}
+		parts = append(parts, fmt.Sprintf("%s%s%s", colorDim, label, colorReset))
 	} else if n.AgentName != "" {
 		parts = append(parts, fmt.Sprintf("%s%s%s", colorGreen, n.AgentName, colorReset))
 	}
